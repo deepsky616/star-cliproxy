@@ -54,6 +54,8 @@ response = client.chat.completions.create(
 
 ### 1. Clone & Install
 
+Before cloning, use Git 2.56.1 or later, a patched maintenance release, or a Git package with your OS vendor's [security backport](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/). Clone only from repositories you trust.
+
 ```bash
 git clone https://github.com/starhunt/star-cliproxy.git
 cd star-cliproxy
